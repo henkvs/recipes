@@ -2,6 +2,6 @@
 ## Ingredients
 * avocado
 * lime
-* salt
+* pepper
 ## Instructions
 First, ...
